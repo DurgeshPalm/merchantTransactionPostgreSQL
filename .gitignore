@@ -1,0 +1,94 @@
+# ============================================
+# Global Node.js ignores
+# ============================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+build/
+.next/
+out/
+coverage/
+
+# ============================================
+# Root-level ignores for both backend + frontend
+# ============================================
+
+# Logs
+logs/
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.env
+*.env.development
+*.env.production
+*.env.test
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor folders
+.vscode/
+.idea/
+*.swp
+
+# ============================================
+# NESTJS (backend) specific
+# ============================================
+
+backend-nestjs/dist/
+backend-nestjs/node_modules/
+backend-nestjs/.env
+backend-nestjs/.env.local
+backend-nestjs/.env.development
+backend-nestjs/.env.production
+backend-nestjs/.env.test
+
+# Prisma
+backend-nestjs/prisma/dev.db
+backend-nestjs/prisma/*.db-journal
+backend-nestjs/prisma/.env
+
+# ============================================
+# NEXTJS (frontend) specific
+# ============================================
+
+frontend-nextjs/.next/
+frontend-nextjs/node_modules/
+frontend-nextjs/out/
+frontend-nextjs/.env
+frontend-nextjs/.env.local
+frontend-nextjs/.env.development
+frontend-nextjs/.env.production
+
+# Cache
+frontend-nextjs/.eslintcache
+frontend-nextjs/.turbo/
+frontend-nextjs/.vercel/
+
+# ============================================
+# Misc
+# ============================================
+
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.pem
+
+# Ignore yarn.lock or package-lock if needed
+# Uncomment one if you don't want lock files:
+# yarn.lock
+# package-lock.json
